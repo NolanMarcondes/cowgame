@@ -4,7 +4,7 @@ A 2D farm game written in C++17 with [raylib](https://www.raylib.com/). I made i
 
 You run a small dairy farm: milk the cows, feed them, deliver the milk to the tank before your bucket overflows, and keep the wolves away from the herd. Coins from each day buy upgrades at the barn.
 
-<!-- Screenshot: add an image of the game here, for example ![CowGame](docs/screenshot.png) -->
+![CowGame gameplay: the farmer, the cows, the pond and the barn on day 1](docs/screenshot.png)
 
 ## Game modes
 
